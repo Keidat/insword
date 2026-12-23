@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<link rel="icon" href="guard.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>인검 忍劍 · Minecraft 전투 플러그인</title>
+<meta name="description" content="공격을 흘려 忍을 쌓고 결투에 도전하세요. Paper 1.21.4용 인검 플러그인과 리소스팩, 조작법과 설치 안내.">
+<link rel="canonical" href="https://keidat.github.io/insword/">
+<style>
+*{box-sizing:border-box}html{background:#101319;color:#f6efe2;font:16px/1.7 system-ui,sans-serif;word-break:keep-all}body{margin:0}header,main,footer{width:min(1120px,90%);margin:auto}header,nav,footer,.actions{display:flex;align-items:center;justify-content:space-between;gap:24px}header{padding:22px 0;border-bottom:1px solid #34373d}a{color:inherit;text-decoration:none}nav a:hover,footer a:hover{color:#ffa08a}nav,footer{font-size:14px;color:#cbc9c6}b{letter-spacing:.16em}i{font: bold 22px serif;background:#c74e3d;padding:4px 6px;margin-right:10px;color:white}section{padding:54px 0;border-bottom:1px solid #34373d}.hero{position:relative;padding:96px 0;isolation:isolate}.art{width:63%;position:absolute;right:-4%;top:50%;transform:translateY(-50%);z-index:-1}small{color:#f69b80;letter-spacing:.16em;font-weight:bold}h1,h2{font-family:Batang,"Noto Serif CJK KR",serif;margin:0}h1{font-size:clamp(70px,8vw,110px);line-height:1.45;letter-spacing:-.06em}h1 span{font-size:.42em;color:#c5aa83;letter-spacing:.05em}h2{font-size:34px;margin:6px 0 24px}p{color:#c3c4ca;margin:0 0 28px}.actions{justify-content:flex-start;gap:10px;flex-wrap:wrap}.actions a,button{border:1px solid #66666b;padding:12px 19px;border-radius:5px;font-weight:600;background:#161a21;color:#fff;cursor:pointer}.actions a:first-child,button:hover{background:#ffc1a3;color:#26170f;border-color:#ffc1a3}.actions a:hover{border-color:white}article{display:grid;grid-template-columns:175px 180px 1fr;align-items:center;padding:19px 0;border-top:1px solid #30333a;gap:12px}article span,li{color:#c3c4ca}kbd,code{color:#ffbe9f;font:600 15px monospace}strong{font-size:18px}ol{padding-left:22px}li{margin-bottom:12px}button{margin-left:12px;padding:6px 10px}footer{padding:32px 0}details{color:#e6c191;margin:0 0 20px}summary{cursor:pointer}details p{margin:12px 0}
+@media(max-width:850px){.hero{padding:44px 0}.art{position:static;transform:none;width:100%;max-height:320px;display:block;margin:0 auto 18px}article{grid-template-columns:1fr 1fr}article span{grid-column:1/-1}nav{gap:13px}header{gap:8px}header b{font-size:13px}.actions a{font-size:14px;padding:11px 12px}section{padding:36px 0}}
+</style>
+<header><b><i>忍</i>INSWORD</b><nav><a href="#skills">조작법</a><a href="#install">설치</a><a href="https://github.com/Keidat/insword">GitHub ↗</a></nav></header>
+<main>
+<section class="hero">
+<small>PAPER 1.21.4　 /　 JAVA 21</small>
+<h1>인검 <span>忍劍</span></h1>
+<p>참을 인 자 세 번이면 살인도 면한다.<br>적의 공격을 막아 忍을 쌓고, 반격할 순간을 고르세요.</p>
+<svg class="art" viewBox="0 0 700 490" role="img" aria-label="붉은 해를 가로지르는 은빛 인검과 매듭에 달린 무궁화">
+<defs>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#e9755b"/><stop offset="1" stop-color="#54282b"/></linearGradient>
+<linearGradient id="steel" x2="0" y2="1"><stop stop-color="#626978"/><stop offset=".55" stop-color="#fbfaf4"/><stop offset="1" stop-color="#959396"/></linearGradient>
+<pattern id="grip" width="17" height="30" patternUnits="userSpaceOnUse"><rect width="17" height="30" fill="#34242a"/><path d="M0 0L8 9 17 0 8-9Z" fill="#c18048"/></pattern>
+</defs>
+<circle cx="386" cy="243" r="202" fill="none" stroke="#b99066" opacity=".45"/>
+<circle cx="386" cy="243" r="184" fill="url(#sun)"/>
+<path fill="#101319" opacity=".68" d="M135 313l131-52 93 27 116-75 140 66v167H132Z"/>
+<path fill="#101319" d="M132 372l124-57 60 22 119-46 64 18 121-51v200H132Z"/>
+<g transform="translate(42 412) rotate(-27)">
+<path d="M148-13Q575 3 699-57Q688-19 618-7Q501 20 148 13Z" fill="url(#steel)" stroke="#d6cebb"/>
+<path d="M149 11Q643 21 699-57Q672 16 149 14" fill="white"/>
+<rect x="0" y="-14" width="147" height="28" rx="6" fill="url(#grip)" stroke="#b99565" stroke-width="2"/>
+<path d="M8-14V14M130-14V14M158-13V13" stroke="#dab27e" stroke-width="8"/>
+<ellipse cx="145" rx="7" ry="39" fill="#34252a" stroke="#efc384" stroke-width="3"/>
+</g>
+<path d="M43 411q-19 12 2 29m0 0l-6 42m6-42l6 41" stroke="#8fae88" stroke-width="3" fill="none"/>
+<g fill="#ffa9af" transform="translate(45 440)"><ellipse cy="-8" rx="6" ry="9"/><ellipse cy="-8" rx="6" ry="9" transform="rotate(72)"/><ellipse cy="-8" rx="6" ry="9" transform="rotate(144)"/><ellipse cy="-8" rx="6" ry="9" transform="rotate(216)"/><ellipse cy="-8" rx="6" ry="9" transform="rotate(288)"/><circle r="4" fill="#fbd979"/></g>
+</svg>
+<div class="actions"><a download href="insword-1.2.1.jar">플러그인 ↓ JAR</a><a download href="insword-resourcepack.zip">리소스팩 ↓ ZIP</a></div>
+</section>
+<section id="skills"><small>01　/　COMBAT</small><h2>인검 조작법</h2>
+<article><kbd>좌클릭</kbd><strong>베기</strong><span>정면의 적 한 명을 벱니다.</span></article>
+<article><kbd>우클릭</kbd><strong>이대도강</strong><span>0.5초 안에 첫 공격을 막으면 忍을 하나 얻습니다. 최대 3개까지 쌓입니다. 재사용 10초.</span></article>
+<article><kbd>Shift + 우클릭</kbd><strong>忍 해방</strong><span>쌓인 忍을 모두 소모해 힘과 신속을 얻습니다.</span></article>
+<details><summary>단계별 강화 효과 보기</summary><p>1개 · 거기까지 하지 — 힘 I, 신속 I (5초)<br>2개 · 마지막 기회야 — 힘 III, 신속 II (7초)<br>3개 · 더 이상은 못 참아 — 힘 V, 신속 III (10초)</p></details>
+<article><kbd>Q</kbd><strong>집중</strong><span>앞으로 6블록 돌진하며 경로의 적을 찌릅니다. 최대 2회, 5초마다 1회 충전됩니다.</span></article>
+<article><kbd>Shift + 좌클릭</kbd><strong>명예결투</strong><span>간찰에 맞은 적에게 3초간 구속 II를 걸고 15초간 그 적에게 1.5배 피해를 줍니다. 재사용 20초.</span></article>
+</section>
+<section id="install"><small>02　/　SETUP</small><h2>설치와 지급</h2>
+<ol><li>Paper 1.21.4 서버를 끄고 JAR 파일을 <code>plugins</code> 폴더에 넣은 뒤 서버를 시작하세요.</li>
+<li>리소스팩 ZIP을 압축 그대로 마인크래프트의 <code>resourcepacks</code> 폴더에 넣고 게임 설정에서 활성화하세요.</li>
+<li>게임에서 OP 또는 <code>saint.give</code> 권한으로 <code>/ins</code>를 입력하세요.<button aria-live="polite">명령어 복사</button></li></ol>
+설정 변경 후에는 <code>/ins reload</code>를 실행하세요. 기본 권한은 OP입니다.</section>
+</main>
+<footer>INSWORD　v1.2.1<a href="SHA256SUMS.txt">파일 검증용 SHA-256 ↗</a></footer>
+<script>
+document.querySelector('button').onclick=async function(){
+try{await navigator.clipboard.writeText('/ins');this.textContent='복사 완료'}catch{this.textContent='/ins 직접 입력'}
+}
+</script>
+</html>

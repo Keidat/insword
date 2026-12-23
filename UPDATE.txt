@@ -1,0 +1,10 @@
+기존 Keidat/insword 저장소 폴더 최상위에 압축을 풀어 주세요. .git 폴더는 유지합니다.
+GitHub Settings → Pages → Deploy from a branch → main → / (root) → Save
+CMD에서 update.cmd 실행 후 원격 주소, 기존 커밋과 스테이징한 파일을 확인하고 Y로 진행하세요.
+기존 스테이징 변경도 포함됩니다. 원격 변경이 있으면 중단합니다.
+
+수동 실행 명령어
+git add -- .nojekyll index.html guard.png insword-1.2.1.jar insword-resourcepack.zip SHA256SUMS.txt UPDATE.txt update.cmd
+git status
+git commit -m "Update INSWORD GitHub Pages"
+git push origin main
