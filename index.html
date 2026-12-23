@@ -9,11 +9,21 @@
 <style>
 *{box-sizing:border-box}html{background:#101319;color:#f6efe2;font:16px/1.7 system-ui,sans-serif;word-break:keep-all}body{margin:0}header,main,footer{width:min(1120px,90%);margin:auto}header,nav,footer,.actions{display:flex;align-items:center;justify-content:space-between;gap:24px}header{padding:22px 0;border-bottom:1px solid #34373d}a{color:inherit;text-decoration:none}nav a:hover,footer a:hover{color:#ffa08a}nav,footer{font-size:14px;color:#cbc9c6}b{letter-spacing:.16em}i{font: bold 22px serif;background:#c74e3d;padding:4px 6px;margin-right:10px;color:white}section{padding:54px 0;border-bottom:1px solid #34373d}.hero{position:relative;padding:96px 0;isolation:isolate}.art{width:63%;position:absolute;right:-4%;top:50%;transform:translateY(-50%);z-index:-1}small{color:#f69b80;letter-spacing:.16em;font-weight:bold}h1,h2{font-family:Batang,"Noto Serif CJK KR",serif;margin:0}h1{font-size:clamp(70px,8vw,110px);line-height:1.45;letter-spacing:-.06em}h1 span{font-size:.42em;color:#c5aa83;letter-spacing:.05em}h2{font-size:34px;margin:6px 0 24px}p{color:#c3c4ca;margin:0 0 28px}.actions{justify-content:flex-start;gap:10px;flex-wrap:wrap}.actions a,button{border:1px solid #66666b;padding:12px 19px;border-radius:5px;font-weight:600;background:#161a21;color:#fff;cursor:pointer}.actions a:first-child,button:hover{background:#ffc1a3;color:#26170f;border-color:#ffc1a3}.actions a:hover{border-color:white}article{display:grid;grid-template-columns:175px 180px 1fr;align-items:center;padding:19px 0;border-top:1px solid #30333a;gap:12px}article span,li{color:#c3c4ca}kbd,code{color:#ffbe9f;font:600 15px monospace}strong{font-size:18px}ol{padding-left:22px}li{margin-bottom:12px}button{margin-left:12px;padding:6px 10px}footer{padding:32px 0}details{color:#e6c191;margin:0 0 20px}summary{cursor:pointer}details p{margin:12px 0}
 @media(max-width:850px){.hero{padding:44px 0}.art{position:static;transform:none;width:100%;max-height:320px;display:block;margin:0 auto 18px}article{grid-template-columns:1fr 1fr}article span{grid-column:1/-1}nav{gap:13px}header{gap:8px}header b{font-size:13px}.actions a{font-size:14px;padding:11px 12px}section{padding:36px 0}}
+
+.latest{display:inline-block;background:#392825;border:1px solid #855747;border-radius:4px;color:#ffbf9d;font-size:15px;padding:3px 11px;margin:0 14px 6px 0;font-weight:700}
+.history{display:inline-block;margin-top:19px;font-size:15px;color:#ffbd9f;text-decoration:underline;text-underline-offset:5px}
+#versions article{grid-template-columns:105px 1fr auto}
+#versions h3{color:#edb397;margin:30px 0 10px;font-size:16px}
+#versions article div{display:flex;gap:10px}
+#versions article a{font:600 14px system-ui;color:#ffcfb7;padding:9px 14px;border:1px solid #584338;border-radius:5px}
+#versions article a:hover{background:#ffcfb7;color:#211b19}
+#versions p a{color:#ffcfb7;text-decoration:underline}
+@media(max-width:680px){#versions article{grid-template-columns:1fr auto;gap:4px}#versions article div{grid-column:2;grid-row:1}#versions article span{grid-row:2;font-size:14px}#versions article a{padding:8px 10px}.hero small{display:block;font-size:12px}}
 </style>
 <header><b><i>忍</i>INSWORD</b><nav><a href="#skills">조작법</a><a href="#install">설치</a><a href="https://github.com/Keidat/insword">GitHub ↗</a></nav></header>
 <main>
 <section class="hero">
-<small>PAPER 26.3　 /　 JAVA 25</small>
+<span class="latest">최신 버전　v1.6.0</span><small>PAPER 26.3　 /　 JAVA 25</small>
 <h1>인검 <span>忍劍</span></h1>
 <p>참을 인 자 세 번이면 살인도 면한다.<br>적의 공격을 막아 忍을 쌓고, 반격할 순간을 고르세요.</p>
 <svg class="art" viewBox="0 0 700 490" role="img" aria-label="붉은 해를 가로지르는 은빛 인검과 매듭에 달린 무궁화">
@@ -36,7 +46,8 @@
 <path d="M43 411q-19 12 2 29m0 0l-6 42m6-42l6 41" stroke="#8fae88" stroke-width="3" fill="none"/>
 <g fill="#ffa9af" transform="translate(45 440)"><ellipse cy="-8" rx="6" ry="9"/><ellipse cy="-8" rx="6" ry="9" transform="rotate(72)"/><ellipse cy="-8" rx="6" ry="9" transform="rotate(144)"/><ellipse cy="-8" rx="6" ry="9" transform="rotate(216)"/><ellipse cy="-8" rx="6" ry="9" transform="rotate(288)"/><circle r="4" fill="#fbd979"/></g>
 </svg>
-<div class="actions"><a download href="insword-1.5.0.jar">플러그인 ↓ JAR</a><a download href="insword-resourcepack.zip">리소스팩 ↓ ZIP</a></div>
+<div class="actions"><a download href="insword-1.6.0.jar">v1.6.0 플러그인 ↓ JAR</a><a download href="insword-resourcepack.zip">리소스팩 ↓ ZIP</a></div>
+<a class="history" href="#versions">이전 버전 다운로드 ↓</a>
 </section>
 <section id="skills"><small>01　/　COMBAT</small><h2>인검 조작법</h2><p>아래 수치는 기본값입니다. 서버에서 /ins info로 현재 효과를 확인하세요.</p>
 <article><kbd>좌클릭</kbd><strong>베기</strong><span>정면의 적 한 명을 벱니다.</span></article>
@@ -50,13 +61,30 @@
 <ol><li>Paper 26.3 서버를 끄고 JAR 파일을 <code>plugins</code> 폴더에 넣은 뒤 서버를 시작하세요.</li>
 <li>접속 시 인검 리소스팩 요청을 수락하세요. 적용되지 않으면 <code>/ins pack status</code>로 확인하고 <code>/ins pack</code>으로 다시 요청하세요.</li>
 <li>OP 또는 지급 권한이 있는 플레이어는 <code>/ins</code>로 인검을 받습니다. 일반 플레이어는 도움말이 열립니다.<button aria-live="polite">명령어 복사</button></li></ol>
+<details open><summary>v1.6.0 · 게임 안에서 설정 변경</summary>
+<p>OP 또는 <code>saint.reload</code> 권한으로 <code>/ins config</code>를 입력하세요. 이대도강을 열고 패링 쿨타임에 <code>7.5</code>를 입력한 뒤 저장하면 다음 사용부터 7.5초가 적용됩니다. 리소스팩 설정은 체크박스로 선택하세요.</p></details>
 <details open><summary>명령어와 권한</summary>
 <p><code>/ins help</code> 클릭 가능한 도움말 · <code>/ins info</code> 조작법 · <code>/ins status</code> 스택과 재사용 시간 · <code>/ins version</code> 버전<br>
 <code>/ins give [닉네임]</code> 인검 지급 (saint.give)<br>
-<code>/ins config</code> 설정 조회 및 변경 · 예시 <code>/ins config parry-cooldown 7.5</code> (saint.reload)<br><code>/ins reload</code> 전체 설정 갱신 · <code>/ins pack reload</code> 팩 설정과 해시 갱신 (saint.reload)</p></details>
+<code>/ins config</code> 설정창 열기 · 예시 <code>/ins config parry-cooldown 7.5</code> (saint.reload)<br><code>/ins reload</code> 전체 설정 갱신 · <code>/ins pack reload</code> 팩 설정과 해시 갱신 (saint.reload)</p></details>
 <details><summary>관리자용 리소스팩 설정</summary><p>plugins/Saint/config.yml에서 pack-auto는 기본 true, pack-required는 기본 false입니다. 강제 적용 시 거부하면 접속이 종료될 수 있습니다. 같은 팩을 server.properties에 중복 등록하지 마세요. 인검은 saint:ingeom 전용 모델을 사용합니다. 기존 인검 팩은 해제하세요.</p></details></section>
+<section id="versions">
+<small>03　/　VERSIONS</small><h2>이전 버전 다운로드</h2>
+<p>서버 버전에 맞춰 같은 줄의 플러그인과 리소스팩을 받으세요. 서버에는 인검 JAR 하나만 설치하세요.</p>
+<p>이전 외형을 유지하려면 v1.3.0 이상에서 <code>pack-auto: false</code>로 설정하고 해당 ZIP을 직접 적용하세요.</p>
+<p>v1.5.0에서 칼끝 각도를 올리기 전의 모습은 <a download href="versions/insword-pack-1.5.0-original.zip">기존 각도 팩 ↓</a>으로 사용할 수 있습니다.</p>
+<h3>Paper 26.3 · Java 25</h3><article><strong>v1.5.0</strong><span>쿨타임과 단계별 버프 설정</span><div><a download href="versions/insword-1.5.0.jar" aria-label="v1.5.0 플러그인 JAR">JAR ↓</a><a download href="versions/insword-pack-1.5.0.zip" aria-label="v1.5.0 리소스팩 ZIP">팩 ZIP ↓</a></div></article>
+<article><strong>v1.4.2</strong><span>기본 철검에 맞춘 손잡이 위치</span><div><a download href="versions/insword-1.4.2.jar" aria-label="v1.4.2 플러그인 JAR">JAR ↓</a><a download href="versions/insword-pack-1.4.2.zip" aria-label="v1.4.2 리소스팩 ZIP">팩 ZIP ↓</a></div></article>
+<article><strong>v1.4.1</strong><span>명예결투 간찰 모델 추가</span><div><a download href="versions/insword-1.4.1.jar" aria-label="v1.4.1 플러그인 JAR">JAR ↓</a><a download href="versions/insword-pack-1.4.1.zip" aria-label="v1.4.1 리소스팩 ZIP">팩 ZIP ↓</a></div></article>
+<article><strong>v1.4.0</strong><span>인검 전용 모델과 게임 내 설정</span><div><a download href="versions/insword-1.4.0.jar" aria-label="v1.4.0 플러그인 JAR">JAR ↓</a><a download href="versions/insword-pack-1.4.0.zip" aria-label="v1.4.0 리소스팩 ZIP">팩 ZIP ↓</a></div></article>
+<h3>Paper 1.21.4 · Java 21</h3><article><strong>v1.3.0</strong><span>리소스팩 자동 요청과 명령어 도움말</span><div><a download href="versions/insword-1.3.0.jar" aria-label="v1.3.0 플러그인 JAR">JAR ↓</a><a download href="versions/insword-pack-1.3.0.zip" aria-label="v1.3.0 리소스팩 ZIP">팩 ZIP ↓</a></div></article>
+<article><strong>v1.2.1</strong><span>/ins 단축 명령어 추가</span><div><a download href="versions/insword-1.2.1.jar" aria-label="v1.2.1 플러그인 JAR">JAR ↓</a><a download href="versions/insword-pack-1.2.1.zip" aria-label="v1.2.1 리소스팩 ZIP">팩 ZIP ↓</a></div></article>
+<article><strong>v1.2.0</strong><span>설정 다시 읽기와 배포 자동화</span><div><a download href="versions/insword-1.2.0.jar" aria-label="v1.2.0 플러그인 JAR">JAR ↓</a><a download href="versions/insword-pack-1.2.0.zip" aria-label="v1.2.0 리소스팩 ZIP">팩 ZIP ↓</a></div></article>
+<article><strong>v1.1.0</strong><span>칼집과 코등이 각인, 쿨타임 표시</span><div><a download href="versions/insword-1.1.0.jar" aria-label="v1.1.0 플러그인 JAR">JAR ↓</a><a download href="versions/insword-pack-1.1.0.zip" aria-label="v1.1.0 리소스팩 ZIP">팩 ZIP ↓</a></div></article>
+<article><strong>v1.0.0</strong><span>인검과 네 가지 기본 기술 첫 공개</span><div><a download href="versions/insword-1.0.0.jar" aria-label="v1.0.0 플러그인 JAR">JAR ↓</a><a download href="versions/insword-pack-1.0.0.zip" aria-label="v1.0.0 리소스팩 ZIP">팩 ZIP ↓</a></div></article>
+</section>
 </main>
-<footer>INSWORD　v1.5.0<a href="SHA256SUMS.txt">파일 검증용 SHA-256 ↗</a></footer>
+<footer>INSWORD　v1.6.0<a href="SHA256SUMS.txt">파일 검증용 SHA-256 ↗</a></footer>
 <script>
 document.querySelector('button').onclick=async function(){
 try{await navigator.clipboard.writeText('/ins');this.textContent='복사 완료'}catch{this.textContent='/ins 직접 입력'}
