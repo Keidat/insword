@@ -1,7 +1,7 @@
 @echo off
 setlocal
 cd /d "%~dp0" || exit /b 1
-set "FILES=.nojekyll index.html guard.png insword-1.3.0.jar insword-resourcepack.zip SHA256SUMS.txt UPDATE.txt update.cmd"
+set "FILES=.nojekyll index.html guard.png insword-1.4.0.jar insword-resourcepack.zip SHA256SUMS.txt UPDATE.txt update.cmd"
 for %%F in (%FILES%) do if not exist "%%F" goto fail
 if exist ".git" goto existing
 set "DEST=%TEMP%\insword-%RANDOM%-%RANDOM%"
@@ -22,7 +22,7 @@ git add -- %FILES% || goto fail
 git diff --cached --quiet
 if errorlevel 2 goto fail
 if not errorlevel 1 goto push
-git commit -m "Update INSWORD Pages v1.3.0" || goto fail
+git commit -m "Update INSWORD Pages v1.4.0" || goto fail
 :push
 git push origin main || goto fail
 echo Done. https://keidat.github.io/insword/
