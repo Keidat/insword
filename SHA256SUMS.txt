@@ -1,2 +1,2 @@
-0aeefa3ad60386567f73f481ce9aa9beed415ac85cd5340f83685fa587afd8ec  insword-1.4.0.jar
-470d97bfe4b56e73eb1cb27db940819d9193ea493fdb539baf5b9beb55d95e4b  insword-resourcepack.zip
+a2666b23676426321e31c5be47cd9a41b2880a8778be6502505cc8ec240bbe78  insword-1.4.1.jar
+0cd7926c1336557d6a6e4454f8daf9d74a47b0f6ca68d6758fbd9a728383fcb5  insword-resourcepack.zip

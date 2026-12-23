@@ -1,32 +1,16 @@
-인검 1.4.0 · Windows CMD
+인검 1.4.1 · 검 방향과 명예결투 간찰 모델 수정
+새로 압축을 푼 폴더에서 CMD를 열어 실행하세요. .git이 이미 있으면 아래 초기화 대신 update.cmd를 사용하세요.
 
-압축 해제 폴더에서 CMD를 열고 실행하세요.
+git init -b main
+git remote add origin https://github.com/Keidat/insword.git
+git fetch origin main
+git reset --mixed origin/main
+if not exist .nojekyll type nul > .nojekyll
+git add -- .nojekyll index.html guard.png insword-1.4.1.jar insword-resourcepack.zip SHA256SUMS.txt UPDATE.txt update.cmd
+git commit -m "인검 v1.4.1 검 방향 및 간찰 모델 수정"
+git push -u origin main
 
-update.cmd
-
-Git for Windows와 GitHub 로그인이 필요합니다. .git이 없으면 %TEMP% 아래에 Keidat/insword의 main을 새로 복제해 배포 파일만 복사합니다. 기존 저장소에서는 현재 main을 사용합니다.
-원격 주소와 변경 파일, 미전송 커밋을 확인하고 Y를 누르세요. 다른 저장소라면 N을 누르세요. 기존 스테이징 변경이 있거나 원격이 앞서면 중단합니다. 강제 푸시나 git add -A는 사용하지 마세요.
-Pages는 main / (root)로 설정합니다. 이전 버전 JAR는 원격에서 자동 삭제하지 않습니다.
-
-서버를 끄고 기존 Saint 또는 insword JAR를 plugins 밖으로 옮긴 뒤 insword-1.4.0.jar 하나만 넣고 시작하세요.
-팩 주소 https://keidat.github.io/insword/insword-resourcepack.zip
-기존 config.yml에도 기본값을 자동 사용합니다. 변경하려면 아래 두 줄을 최상위에 추가하거나 수정하세요.
-pack-auto: true
-pack-required: false
-/ins pack reload는 팩 설정과 SHA-1을 갱신하고 자동 요청이 켜져 있으면 접속자에게 다시 요청합니다. 시작 시에도 해시를 확인합니다. 확인 실패 시 이전 해시 또는 내장 해시를 사용합니다.
-강제 적용 시 거부하면 접속이 종료될 수 있습니다. server.properties에 같은 팩을 중복 등록하지 마세요.
-명령어 목록 /ins help · 재요청 /ins pack · 상태 /ins pack status
-
-Paper 26.3 / Java 25. 먼저 GitHub Pages에 새 팩을 올린 후 서버 JAR를 교체하세요.
-기존 인검 팩을 수동 설치했다면 해제하세요. 이나리 팩은 유지할 수 있습니다.
-게임 안에서 /ins config 로 값을 확인하세요. OP 또는 saint.reload 권한이 필요합니다.
-/ins config parry-ticks 10
-/ins config dash-distance 8
-/ins config dash-damage 6
-/ins config letter-range 24
-/ins config letter-damage 2
-/ins config pack-auto true
-/ins config pack-required false
-변경은 config.yml에 저장됩니다. 팩 설정은 다음 요청부터 적용됩니다.
-/ins pack reload 로 팩을 갱신하고 /ins pack status 로 상태를 확인하세요.
-26.4는 알파 API 컴파일만 확인했습니다. 전환 전 테스트 서버에서 검증하세요.
+다른 원격 파일을 삭제 대상으로 등록하지 않도록 이 폴더에서 git add -A는 사용하지 마세요.
+Pages 반영 후 서버를 끄고 구버전 JAR를 plugins 밖으로 옮긴 뒤 새 버전 하나만 넣고 시작하세요.
+이전 수동 팩을 해제하고 /ins pack reload 실행 후 /ins pack status 로 적용 상태를 확인하세요.
+F5로 3인칭 양손 방향을 확인하고 Shift+좌클릭으로 명예결투 간찰을 던져 보세요.
