@@ -1,0 +1,20 @@
+plugins { id 'java' }
+version = file('src/main/resources/plugin.yml').readLines('UTF-8').find { it.startsWith('version:') }.split(':')[1].trim()
+repositories {
+    mavenCentral()
+    maven { url = 'https://repo.papermc.io/repository/maven-public/' }
+}
+dependencies { compileOnly 'io.papermc.paper:paper-api:1.21.4-R0.1-SNAPSHOT' }
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+tasks.register('combatTest', JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'saint.CombatTest'
+    enableAssertions = true
+}
+check.dependsOn combatTest
+tasks.withType(AbstractArchiveTask).configureEach {
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}
