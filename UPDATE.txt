@@ -1,4 +1,4 @@
-인검 1.4.1 · 검 방향과 명예결투 간찰 모델 수정
+인검 1.4.2 · 3인칭 손잡이 위치와 검 방향 보정
 새로 압축을 푼 폴더에서 CMD를 열어 실행하세요. .git이 이미 있으면 아래 초기화 대신 update.cmd를 사용하세요.
 
 git init -b main
@@ -6,8 +6,8 @@ git remote add origin https://github.com/Keidat/insword.git
 git fetch origin main
 git reset --mixed origin/main
 if not exist .nojekyll type nul > .nojekyll
-git add -- .nojekyll index.html guard.png insword-1.4.1.jar insword-resourcepack.zip SHA256SUMS.txt UPDATE.txt update.cmd
-git commit -m "인검 v1.4.1 검 방향 및 간찰 모델 수정"
+git add -- .nojekyll index.html guard.png insword-1.4.2.jar insword-resourcepack.zip SHA256SUMS.txt UPDATE.txt update.cmd
+git commit -m "인검 v1.4.2 3인칭 손잡이 위치와 검 방향 보정"
 git push -u origin main
 
 다른 원격 파일을 삭제 대상으로 등록하지 않도록 이 폴더에서 git add -A는 사용하지 마세요.
