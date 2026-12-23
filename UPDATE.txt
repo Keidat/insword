@@ -1,4 +1,4 @@
-인검 1.4.2 · 3인칭 손잡이 위치와 검 방향 보정
+인검 1.5.0 · 3인칭 칼끝 8도 올림
 새로 압축을 푼 폴더에서 CMD를 열어 실행하세요. .git이 이미 있으면 아래 초기화 대신 update.cmd를 사용하세요.
 
 git init -b main
@@ -6,11 +6,22 @@ git remote add origin https://github.com/Keidat/insword.git
 git fetch origin main
 git reset --mixed origin/main
 if not exist .nojekyll type nul > .nojekyll
-git add -- .nojekyll index.html guard.png insword-1.4.2.jar insword-resourcepack.zip SHA256SUMS.txt UPDATE.txt update.cmd
-git commit -m "인검 v1.4.2 3인칭 손잡이 위치와 검 방향 보정"
+git add -- .nojekyll index.html guard.png insword-1.5.0.jar insword-resourcepack.zip SHA256SUMS.txt UPDATE.txt update.cmd
+git commit -m "인검 v1.5.0 3인칭 칼끝 8도 올림"
 git push -u origin main
 
 다른 원격 파일을 삭제 대상으로 등록하지 않도록 이 폴더에서 git add -A는 사용하지 마세요.
-Pages 반영 후 서버를 끄고 구버전 JAR를 plugins 밖으로 옮긴 뒤 새 버전 하나만 넣고 시작하세요.
+v1.5.0 서버는 JAR 교체 없이 Pages 배포 완료 후 팩을 갱신하세요.
 이전 수동 팩을 해제하고 /ins pack reload 실행 후 /ins pack status 로 적용 상태를 확인하세요.
 F5로 3인칭 양손 방향을 확인하고 Shift+좌클릭으로 명예결투 간찰을 던져 보세요.
+
+게임 내 설정 (OP 또는 saint.reload)
+/ins config
+/ins config parry-cooldown 7.5
+/ins config dash-cooldown 3
+/ins config letter-cooldown 15
+/ins config duel-multiplier 2
+/ins config buff-3-duration 12
+
+쿨타임은 초 단위(0~3600, 0.05초 간격)입니다. parry-ticks만 틱 단위입니다.
+파일을 수정한 경우 /ins reload를 실행하세요. 명령어 변경은 즉시 저장됩니다.
