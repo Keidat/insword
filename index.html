@@ -36,7 +36,7 @@
 <path d="M43 411q-19 12 2 29m0 0l-6 42m6-42l6 41" stroke="#8fae88" stroke-width="3" fill="none"/>
 <g fill="#ffa9af" transform="translate(45 440)"><ellipse cy="-8" rx="6" ry="9"/><ellipse cy="-8" rx="6" ry="9" transform="rotate(72)"/><ellipse cy="-8" rx="6" ry="9" transform="rotate(144)"/><ellipse cy="-8" rx="6" ry="9" transform="rotate(216)"/><ellipse cy="-8" rx="6" ry="9" transform="rotate(288)"/><circle r="4" fill="#fbd979"/></g>
 </svg>
-<div class="actions"><a download href="insword-1.2.1.jar">플러그인 ↓ JAR</a><a download href="insword-resourcepack.zip">리소스팩 ↓ ZIP</a></div>
+<div class="actions"><a download href="insword-1.3.0.jar">플러그인 ↓ JAR</a><a download href="insword-resourcepack.zip">리소스팩 ↓ ZIP</a></div>
 </section>
 <section id="skills"><small>01　/　COMBAT</small><h2>인검 조작법</h2>
 <article><kbd>좌클릭</kbd><strong>베기</strong><span>정면의 적 한 명을 벱니다.</span></article>
@@ -48,11 +48,15 @@
 </section>
 <section id="install"><small>02　/　SETUP</small><h2>설치와 지급</h2>
 <ol><li>Paper 1.21.4 서버를 끄고 JAR 파일을 <code>plugins</code> 폴더에 넣은 뒤 서버를 시작하세요.</li>
-<li>리소스팩 ZIP을 압축 그대로 마인크래프트의 <code>resourcepacks</code> 폴더에 넣고 게임 설정에서 활성화하세요.</li>
-<li>게임에서 OP 또는 <code>saint.give</code> 권한으로 <code>/ins</code>를 입력하세요.<button aria-live="polite">명령어 복사</button></li></ol>
-설정 변경 후에는 <code>/ins reload</code>를 실행하세요. 기본 권한은 OP입니다.</section>
+<li>접속 시 인검 리소스팩 요청을 수락하세요. 적용되지 않으면 <code>/ins pack status</code>로 확인하고 <code>/ins pack</code>으로 다시 요청하세요.</li>
+<li>OP 또는 지급 권한이 있는 플레이어는 <code>/ins</code>로 인검을 받습니다. 일반 플레이어는 도움말이 열립니다.<button aria-live="polite">명령어 복사</button></li></ol>
+<details open><summary>명령어와 권한</summary>
+<p><code>/ins help</code> 클릭 가능한 도움말 · <code>/ins info</code> 조작법 · <code>/ins status</code> 스택과 재사용 시간 · <code>/ins version</code> 버전<br>
+<code>/ins give [닉네임]</code> 인검 지급 (saint.give)<br>
+<code>/ins reload</code> 전체 설정 갱신 · <code>/ins pack reload</code> 팩 설정과 해시 갱신 (saint.reload)</p></details>
+<details><summary>관리자용 리소스팩 설정</summary><p>plugins/Saint/config.yml에서 pack-auto는 기본 true, pack-required는 기본 false입니다. 강제 적용 시 거부하면 접속이 종료될 수 있습니다. 같은 팩을 server.properties에 중복 등록하지 마세요. 다른 팩도 철검 모델을 변경하면 병합이 필요할 수 있습니다.</p></details></section>
 </main>
-<footer>INSWORD　v1.2.1<a href="SHA256SUMS.txt">파일 검증용 SHA-256 ↗</a></footer>
+<footer>INSWORD　v1.3.0<a href="SHA256SUMS.txt">파일 검증용 SHA-256 ↗</a></footer>
 <script>
 document.querySelector('button').onclick=async function(){
 try{await navigator.clipboard.writeText('/ins');this.textContent='복사 완료'}catch{this.textContent='/ins 직접 입력'}
