@@ -1,0 +1,6 @@
+# 20틱 = 1초, 피해 2 = 하트 1개 (방어 적용 전)
+parry-ticks: 10
+dash-distance: 6
+dash-damage: 6
+letter-range: 24
+letter-damage: 2

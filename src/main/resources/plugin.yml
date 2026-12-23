@@ -1,0 +1,13 @@
+name: Saint
+version: 1.2.1
+main: saint.Saint
+api-version: '1.21.4'
+commands:
+  insword:
+    aliases: [ins, saint]
+    description: 인검 지급 및 설정 다시 읽기
+permissions:
+  saint.give:
+    default: op
+  saint.reload:
+    default: op
